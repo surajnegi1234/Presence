@@ -1,0 +1,151 @@
+/* Components/Company/UsersTable.css */
+/* Table card */
+.cd-table-card {
+  background: rgba(31, 41, 55, 0.5);
+  backdrop-filter: blur(8px);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: 1px solid #374151;
+  width: 100%;
+}
+
+.cd-table-header {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #374151;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.cd-table-title {
+  margin: 0;
+  color: #f3f4f6;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.cd-search-container {
+  position: relative;
+  width: 250px;
+}
+
+.cd-search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6b7280;
+}
+
+.cd-search-input {
+  width: 100%;
+  padding: 10px 10px 10px 40px;
+  background-color: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  color: white;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.cd-search-input:focus {
+  border-color: #6366f1;
+}
+
+.cd-search-input::placeholder {
+  color: #6b7280;
+}
+
+/* Table styles */
+.cd-table-container {
+  overflow-x: auto;
+  padding: 0 20px 20px;
+  width: 100%;
+}
+
+.cd-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-top: 10px;
+}
+
+.cd-table th {
+  background-color: #4f46e5;
+  color: white;
+  font-weight: 500;
+  text-align: left;
+  padding: 14px 20px;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid #374151;
+}
+
+.cd-table-row {
+  transition: background-color 0.2s ease;
+}
+
+.cd-table-row:hover {
+  background-color: rgba(55, 65, 81, 0.5);
+}
+
+.cd-table-row:nth-child(odd) {
+  background-color: rgba(31, 41, 55, 0.3);
+}
+
+.cd-table-cell {
+  padding: 16px 20px;
+  border-bottom: 1px solid #374151;
+  color: #d1d5db;
+}
+
+.cd-name-cell {
+  color: #f3f4f6;
+  font-weight: 500;
+}
+
+/* Empty state */
+.cd-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  color: #9ca3af;
+  text-align: center;
+}
+
+.cd-empty-state p {
+  margin-top: 16px;
+  font-size: 1rem;
+}
+
+/* Pagination styles */
+.cd-pagination {
+  padding-bottom: 16px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .cd-table-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .cd-search-container {
+    width: 100%;
+    margin-top: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cd-table-cell, .cd-table th {
+    padding: 12px 10px;
+    font-size: 0.8rem;
+  }
+}

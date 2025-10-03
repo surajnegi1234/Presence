@@ -1,0 +1,367 @@
+.users-table-container {
+	background-color: rgba(31, 41, 55, 0.5);
+	backdrop-filter: blur(8px);
+	border: 1px solid #374151;
+	border-radius: 0.75rem;
+	padding: 1.5rem;
+	box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.users-table-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 1.5rem;
+}
+
+.users-table-title {
+	font-size: 1.5rem;
+	font-weight: 600;
+	color: #f3f4f6;
+	margin: 0;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.users-table-search-container {
+	position: relative;
+}
+
+.users-table-search-input {
+	background-color: #374151;
+	color: #ffffff;
+	padding: 0.5rem 1rem 0.5rem 2.5rem;
+	border-radius: 0.5rem;
+	border: none;
+	outline: none;
+}
+
+.users-table-search-input::placeholder {
+	color: #9ca3af;
+}
+
+.users-table-search-icon {
+	position: absolute;
+	left: 0.75rem;
+	top: 0.6rem;
+	color: #9ca3af;
+	pointer-events: none;
+}
+
+.users-table-wrapper {
+	overflow-x: auto;
+}
+
+.users-table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.users-table thead {
+	background-color: transparent;
+	border-bottom: 1px solid #374151;
+}
+
+.users-table th {
+	padding: 0.75rem 1.5rem;
+	text-align: left;
+	font-size: 0.75rem;
+	font-weight: 500;
+	color: #9ca3af;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+}
+
+.users-table td {
+	padding: 1rem 1.5rem;
+	white-space: nowrap;
+}
+
+.user-name-cell {
+	display: flex;
+	align-items: center;
+}
+
+.user-avatar {
+	height: 2.5rem;
+	width: 2.5rem;
+	border-radius: 9999px;
+	background: linear-gradient(to right, #a78bfa, #60a5fa);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: white;
+	font-weight: 600;
+	margin-right: 1rem;
+}
+
+.user-name {
+	font-size: 0.875rem;
+	color: #f3f4f6;
+	font-weight: 500;
+}
+
+.user-email {
+	color: #d1d5db;
+	font-size: 0.875rem;
+}
+
+.user-role {
+	display: inline-flex;
+	font-size: 0.75rem;
+	font-weight: 600;
+	padding: 0.25rem 0.5rem;
+	border-radius: 9999px;
+	background-color: #1e40af;
+	color: #dbeafe;
+}
+
+.user-status {
+	display: inline-flex;
+	font-size: 0.75rem;
+	font-weight: 600;
+	padding: 0.25rem 0.5rem;
+	border-radius: 9999px;
+}
+
+.status-active {
+	background-color: #065f46;
+	color: #d1fae5;
+}
+
+.status-inactive {
+	background-color: #7f1d1d;
+	color: #fecaca;
+}
+
+.user-actions {
+	color: #d1d5db;
+	font-size: 0.875rem;
+}
+
+.btn-edit {
+	color: #818cf8;
+	margin-right: 0.5rem;
+	background: none;
+	border: none;
+	cursor: pointer;
+}
+
+.btn-edit:hover {
+	color: #a5b4fc;
+}
+
+.btn-delete {
+	color: #f87171;
+	background: none;
+	border: none;
+	cursor: pointer;
+}
+
+.btn-delete:hover {
+	color: #fca5a5;
+}
+
+.pagination {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin-top: 20px;
+	gap: 10px;
+}
+
+.pagination-button {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 32px;
+	height: 32px;
+	border: 1px solid #e2e8f0;
+	border-radius: 4px;
+	background-color: white;
+	cursor: pointer;
+	transition: all 0.2s;
+}
+
+.pagination-button:hover:not(:disabled) {
+	background-color: #f1f5f9;
+}
+
+.pagination-button:disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+
+.pagination-info {
+	font-size: 14px;
+	color: #64748b;
+}
+
+/* Device Status Styles */
+.device-status-cell {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.device-icon {
+	color: #9ca3af;
+}
+
+.device-status {
+	padding: 4px 8px;
+	border-radius: 12px;
+	font-size: 0.75rem;
+	font-weight: 500;
+	text-transform: uppercase;
+}
+
+.device-green {
+	background-color: rgba(16, 185, 129, 0.2);
+	color: #10b981;
+	border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.device-orange {
+	background-color: rgba(245, 158, 11, 0.2);
+	color: #f59e0b;
+	border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.device-gray {
+	background-color: rgba(107, 114, 128, 0.2);
+	color: #6b7280;
+	border: 1px solid rgba(107, 114, 128, 0.3);
+}
+
+/* Action Buttons */
+.action-buttons {
+	display: flex;
+	gap: 8px;
+}
+
+.reset-device-btn {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	padding: 6px 12px;
+	background: linear-gradient(135deg, rgba(239, 68, 68, 0.2), rgba(239, 68, 68, 0.3));
+	color: #ef4444;
+	border: 1px solid rgba(239, 68, 68, 0.3);
+	border-radius: 6px;
+	font-size: 0.75rem;
+	font-weight: 500;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+.reset-device-btn:hover:not(:disabled) {
+	background: linear-gradient(135deg, rgba(239, 68, 68, 0.3), rgba(239, 68, 68, 0.4));
+	transform: translateY(-1px);
+}
+
+.reset-device-btn:disabled {
+	opacity: 0.6;
+	cursor: not-allowed;
+	transform: none;
+}
+
+.reset-device-btn.loading {
+	background: linear-gradient(135deg, rgba(245, 158, 11, 0.2), rgba(245, 158, 11, 0.3));
+	color: #f59e0b;
+	border-color: rgba(245, 158, 11, 0.3);
+}
+
+.reset-device-btn.success {
+	background: linear-gradient(135deg, rgba(16, 185, 129, 0.2), rgba(16, 185, 129, 0.3));
+	color: #10b981;
+	border-color: rgba(16, 185, 129, 0.3);
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+	.users-table th:nth-child(5),
+	.users-table td:nth-child(5) {
+		min-width: 120px;
+	}
+}
+
+@media (max-width: 768px) {
+	.users-table th:nth-child(4),
+	.users-table td:nth-child(4) {
+		display: none;
+	}
+	
+	.users-table th:nth-child(5),
+	.users-table td:nth-child(5) {
+		min-width: 100px;
+	}
+	
+	.action-buttons {
+		flex-direction: column;
+		gap: 4px;
+	}
+	
+	.reset-device-btn {
+		font-size: 0.7rem;
+		padding: 4px 8px;
+	}
+}
+
+@media (max-width: 640px) {
+	.users-table th:nth-child(3),
+	.users-table td:nth-child(3) {
+		display: none;
+	}
+	
+	.device-status-cell {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 4px;
+	}
+}
+
+/* Add this to your existing CSS */
+
+.device-blue {
+	background-color: rgba(59, 130, 246, 0.2);
+	color: #3b82f6;
+	border: 1px solid rgba(59, 130, 246, 0.3);
+}
+
+.not-applicable-text {
+	color: #9ca3af;
+	font-size: 0.75rem;
+	font-style: italic;
+}
+
+/* Animation for spinning icon */
+@keyframes spin {
+	from {
+		transform: rotate(0deg);
+	}
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+.animate-spin {
+	animation: spin 1s linear infinite;
+}
+
+/* Error text styling */
+.error-text {
+	display: block;
+	margin-top: 4px;
+	font-size: 0.65rem;
+	color: #ef4444;
+}
+
+/* Toast positioning for this component */
+.users-table-container .toast {
+	position: fixed;
+	top: 20px;
+	right: 20px;
+	z-index: 1000;
+}

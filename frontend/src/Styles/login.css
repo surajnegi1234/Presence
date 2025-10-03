@@ -1,0 +1,178 @@
+
+.loginPage,.registerPage{
+    height: 100vh;
+    width: 100%;
+    margin: auto;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 7px 50px rgb(214,223,213);
+    background-color: white;
+    }
+
+
+.container{
+    height: 75vh;
+    width: 60%;
+    margin: auto;
+    justify-content: space-between;
+    border-radius: 10px;
+    background: hsl(0,0%,91%);
+}
+.formDiv{
+    flex-basis: 50%;
+    margin:auto;
+    flex-direction: column;
+    gap:1.5rem;
+    transform:translateY(-1rem);
+}
+.headerDiv{
+    text-align: center;
+    padding: 1.5rem 0;
+}
+.headerDiv >img{
+    width:  185px;
+    padding-bottom:  .5rem;
+}
+.headerDiv > h3{
+    font-size: 28px;
+    color: var(--primarycolor);
+    font-weight: 700;
+    margin-bottom: -20px;
+    letter-spacing: 0.5px;
+}
+
+.headerDiv .welcome-text{
+    font-size: 18px;
+    color: var(--blackColor);
+    font-weight: 500;
+    margin-top: 0;
+}
+
+.form{
+    gap:1rem;
+}
+
+
+.icon{
+    color:var(--greytext);
+}
+
+input{
+    background:none;
+    outline: none;
+    border: none;
+    width: 200px;
+}
+label{
+    color: var(--blackColor);
+    font-weight: 400;
+    font-size: 14px;
+    padding: .5rem 0;
+    display: block;
+}
+.input{
+    gap: .5rem;
+    padding: 1rem;
+    background: var(--inputColor);
+    border-radius: 10px;
+}
+.btn{
+    display: flex;
+    padding: 1rem;
+    background-color: var(--primarycolor);
+    border-radius: 10px;
+    color: var(--whiteColor);
+    align-items: center;
+    margin: auto;
+    justify-content: center !important;
+    font-size: 16px;
+    width: 100%;
+    gap: .5rem;
+    transition: .3s ease;
+}
+.icon{
+    font-size: 25px;
+    transition: .3s ease;
+}
+
+
+.btn:hover{
+    background: var(--hoverColor);
+    color: var(--blackColor);
+}
+.btn:hover .icon {
+    color: var(--blackColor);
+    transform: translateX(5px);
+  }
+  
+
+
+
+
+  /* Media Queries */
+  @media screen and (max-width: 602px) {
+    .loginPage .container,
+    .registerPage .container {
+      height: 100%;
+      width: 100%;
+      flex-direction: column;
+      padding: 1.5rem;
+    }
+  
+    .loginpage .formDiv,
+    .registerPage .formDiv {
+      gap: 1rem;
+      transform: translateY(-0.5rem);
+    }
+  
+    .loginpage .formDiv .headerdiv,
+    .registerPage .formDiv .headerdiv {
+      padding: 1rem 0;
+    }
+  
+    .loginpage .formDiv .headerdiv img,
+    .registerPage .formDiv .headerdiv img {
+      width: 40px;
+    }
+  
+    .loginpage .formDiv .headerdiv h3,
+    .registerPage .formDiv .headerdiv h3 {
+      font-size: 20px;
+    }
+  
+    .loginpage .formDiv .form,
+    .registerPage .formDiv .form {
+      gap: 0.5rem;
+    }
+  
+    .loginpage .formDiv .form .inputDiv input,
+    .registerPage .formDiv .form .inputDiv input {
+      width: 100%;
+    }
+  }
+  
+  @media screen and (max-width: 678px) {
+    .loginpage .formDiv .headerdiv,
+    .registerPage .formDiv .headerdiv {
+      padding: 1.5rem 0;
+    }
+  
+    .loginpage .formDiv .headerdiv h3,
+    .registerPage .formDiv .headerdiv h3 {
+      font-size: 20px;
+    }
+  
+    .loginpage .formDiv .form .inputDiv input,
+    .registerPage .formDiv .form .inputDiv input {
+      width: 100%;
+      max-width: 200px;
+    }
+  }
+  
+  @media screen and (max-width: 678px) {
+    .loginpage .container,
+    .registerPage .container {
+      width: 85%;
+    }
+  }
+  

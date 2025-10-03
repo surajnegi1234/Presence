@@ -1,0 +1,29 @@
+
+.category-chart-container {
+    background-color: rgb(31, 41, 55); 
+    background-opacity: 0.5; 
+    backdrop-filter: blur(12px); 
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    border-radius: 0.75rem; 
+    padding: 1.5rem; 
+    border: 1px solid rgb(55, 65, 81); 
+}
+
+.category-chart-title {
+    font-size: 1.125rem; 
+    font-weight: 500; 
+    margin-bottom: 1rem;
+    color: rgb(243, 244, 246); 
+}
+
+.chart-container {
+    height: 20rem; 
+}
+
+
+
+.category-chart-container {
+    
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+}

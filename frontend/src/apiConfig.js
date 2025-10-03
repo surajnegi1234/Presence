@@ -1,0 +1,1 @@
+export const API_BASE_URL = "https://api-l5elyl3xbq-uc.a.run.app/v1";

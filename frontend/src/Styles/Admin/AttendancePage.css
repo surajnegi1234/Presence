@@ -1,0 +1,384 @@
+/* AttendancePage.css */
+.ap-container {
+  padding: 24px;
+  background-color: #0f172a;
+  min-height: 100vh;
+  width: 100%;
+  color: white;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+.ap-container::-webkit-scrollbar{
+display: none;
+}
+
+.ap-wrap-content{
+      max-width: 80rem;
+    margin: 0 auto;
+    width: 100%;
+}
+/* Header styles */
+.ap-header {
+  background: rgba(31, 41, 55, 0.5);
+  backdrop-filter: blur(8px);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: 1px solid #374151;
+  display: flex;
+  align-items: center;
+}
+
+.ap-header-icon {
+  background-color: rgba(249, 115, 22, 0.2);
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 16px;
+  flex-shrink: 0;
+}
+
+.ap-header-text h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin: 0;
+  color: #f3f4f6;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.ap-subtitle {
+  color: #9ca3af;
+  margin: 4px 0 0 0;
+  font-size: 1rem;
+}
+
+/* Content area */
+.ap-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Filters card */
+.ap-filters-card {
+  background: rgba(31, 41, 55, 0.5);
+  backdrop-filter: blur(8px);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: 1px solid #374151;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ap-filters-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  width: 100%;
+}
+
+.ap-search-container {
+  position: relative;
+  flex: 1;
+  min-width: 200px;
+}
+
+.ap-search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6b7280;
+}
+
+.ap-search-input {
+  width: 100%;
+  padding: 10px 10px 10px 36px;
+  background-color: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  color: white;
+  font-size: 0.9rem;
+  box-sizing: border-box;
+}
+
+.ap-search-input:focus {
+  border-color: #4f46e5;
+  outline: none;
+}
+
+.ap-date-filters {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ap-date-input-container {
+  position: relative;
+  flex: 1;
+  min-width: 140px;
+}
+
+.ap-date-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6b7280;
+}
+
+.ap-date-input {
+  padding: 10px 10px 10px 36px;
+  background-color: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  color: white;
+  font-size: 0.9rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.ap-date-input:focus {
+  border-color: #4f46e5;
+  outline: none;
+}
+
+.ap-date-separator {
+  color: #6b7280;
+  margin: 0 4px;
+  display: flex;
+  align-items: center;
+}
+
+.ap-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.ap-filter-toggle,
+.ap-search-btn,
+.ap-clear-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+  flex: 1;
+  min-width: 120px;
+}
+
+.ap-filter-toggle {
+  background-color: #1f2937;
+  color: #d1d5db;
+  border: 1px solid #374151;
+}
+
+.ap-filter-toggle:hover {
+  background-color: #374151;
+}
+
+.ap-search-btn {
+  background-color: #4f46e5;
+  color: white;
+}
+
+.ap-search-btn:hover:not(:disabled) {
+  background-color: #4f46e5;
+}
+
+.ap-search-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.ap-clear-btn {
+  background-color: #4b5563;
+  color: white;
+}
+
+.ap-clear-btn:hover {
+  background-color: #6b7280;
+}
+
+.ap-chevron {
+  transition: transform 0.3s ease;
+}
+
+.ap-chevron-up {
+  transform: rotate(180deg);
+}
+
+/* Advanced filters panel */
+.ap-advanced-filters {
+  background: rgba(31, 41, 55, 0.5);
+  backdrop-filter: blur(8px);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: 1px solid #374151;
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ap-filter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.ap-filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ap-filter-group label {
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
+
+.ap-select {
+  padding: 10px;
+  background-color: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  color: white;
+  font-size: 0.9rem;
+  width: 100%;
+}
+
+.ap-select:focus {
+  border-color: #4f46e5;
+  outline: none;
+}
+
+/* Table section */
+.ap-table-section {
+  background: rgba(31, 41, 55, 0.5);
+  backdrop-filter: blur(8px);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: 1px solid #374151;
+}
+
+/* Spinner animation */
+.ap-spinner {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .ap-filters-row {
+    flex-direction: column;
+  }
+  
+  .ap-date-filters {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .ap-container {
+    padding: 16px;
+  }
+  
+  .ap-header {
+    flex-direction: column;
+    text-align: center;
+    padding: 16px;
+  }
+  
+  .ap-header-icon {
+    margin-right: 0;
+    margin-bottom: 12px;
+  }
+  
+  .ap-filters-card {
+    padding: 16px;
+  }
+  
+  .ap-date-filters {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .ap-date-separator {
+    display: none;
+  }
+  
+  .ap-actions {
+    flex-direction: column;
+  }
+  
+  .ap-filter-toggle,
+  .ap-search-btn,
+  .ap-clear-btn {
+    width: 100%;
+  }
+  
+  .ap-advanced-filters {
+    padding: 16px;
+  }
+  
+  .ap-filter-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .ap-container {
+    padding: 12px;
+  overflow-y: auto;
+}
+.ap-container::-webkit-scrollbar{
+display: none;
+}
+  
+  .ap-header {
+    padding: 12px;
+  }
+  
+  .ap-header-text h1 {
+    font-size: 1.5rem;
+  }
+  
+  .ap-subtitle {
+    font-size: 0.9rem;
+  }
+  
+  .ap-filters-card,
+  .ap-advanced-filters {
+    padding: 12px;
+  }
+}

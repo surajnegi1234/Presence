@@ -1,0 +1,36 @@
+.leave-page-container {
+  flex: 1;
+  overflow: auto;
+  position: relative;
+  z-index: 10;
+  padding: 24px;
+}
+
+.leave-main {
+  max-width: 80rem;
+  margin: auto;
+  padding: 1.5rem 1rem;
+}
+
+.leave-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 640px) {
+  .leave-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .leave-page-container {
+ 
+  padding: 16px;
+}
+}
+
+@media (min-width: 1024px) {
+  .leave-stats-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
